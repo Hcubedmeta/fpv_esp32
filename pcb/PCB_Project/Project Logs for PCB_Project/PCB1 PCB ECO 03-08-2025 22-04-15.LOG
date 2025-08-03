@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=GND Pin=HD1-1
+Removed Pin From Net: NetName=GND Pin=U1-2
+Change Component Comment : Designator=JP2 Old Comment=JP8 PIN New Comment=mpu6050
+Change Component Comment : Designator=J1 Old Comment=Jumper 4 New Comment=uart
+Change Component Comment : Designator=JP1 Old Comment=Jumper 5 New Comment=compass
+Added Pin To Net: NetName=NetHD1_1 Pin=HD1-1
+Added Pin To Net: NetName=NetHD1_1 Pin=U1-2
+Added Net: Name=NetHD1_1
